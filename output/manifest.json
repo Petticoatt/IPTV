@@ -3,14 +3,14 @@
   "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
   "group_count": 18,
   "source_count": 45,
-  "channel_count": 6906,
-  "playlist_sha256": "2c9a528b23362032ff1ffb6b14250ae234841ba31ccfe74ba99f6e0371c617c6",
+  "channel_count": 6909,
+  "playlist_sha256": "37106ede60b50ef83ff5cac3a8308e44d254f592e27eb40f4fa110dc2fc29e38",
   "groups": [
     {
       "position": 1,
       "name": "United States",
       "source_count": 14,
-      "channel_count": 1804
+      "channel_count": 1800
     },
     {
       "position": 2,
@@ -58,7 +58,7 @@
       "position": 9,
       "name": "Brazil",
       "source_count": 1,
-      "channel_count": 397
+      "channel_count": 398
     },
     {
       "position": 10,
@@ -70,13 +70,13 @@
       "position": 11,
       "name": "Portugal",
       "source_count": 2,
-      "channel_count": 66
+      "channel_count": 67
     },
     {
       "position": 12,
       "name": "Spain",
       "source_count": 1,
-      "channel_count": 283
+      "channel_count": 286
     },
     {
       "position": 13,
@@ -88,7 +88,7 @@
       "position": 14,
       "name": "Italy",
       "source_count": 2,
-      "channel_count": 397
+      "channel_count": 399
     },
     {
       "position": 15,
@@ -119,9 +119,9 @@
     {
       "group": "United States",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/us.m3u",
-      "sha256": "26f248466a7129a420f3823adecc22afaa640183c14b88cd62ff818569b2f780",
-      "bytes": 154560,
-      "channels": 1071
+      "sha256": "0fe7d90146976885f7c03d0c0590b74df1a289cd1982ab89f254e3f7175669b0",
+      "bytes": 153815,
+      "channels": 1067
     },
     {
       "group": "United States",
@@ -287,9 +287,9 @@
     {
       "group": "Brazil",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/br.m3u",
-      "sha256": "e6ee41976901f06fd0d91d2fd3847d48cae91386a2c073d536492e91f5a55913",
-      "bytes": 48947,
-      "channels": 397
+      "sha256": "206b01dd2053d0859a823c2ca2a6faa89e94c6cf49384d792e39fef9270a917c",
+      "bytes": 49080,
+      "channels": 398
     },
     {
       "group": "Brazil (Pluto TV)",
@@ -301,9 +301,9 @@
     {
       "group": "Portugal",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/pt.m3u",
-      "sha256": "7e003de42f45f6217b42bdaef0e4924ad91f93ea589ab55bf7ebfe5da14ecbcc",
-      "bytes": 12028,
-      "channels": 64
+      "sha256": "69f7f44c33b847217aecd99480cc6a859fa25854239952b8b00da8c417f05944",
+      "bytes": 12134,
+      "channels": 65
     },
     {
       "group": "Portugal",
@@ -315,9 +315,9 @@
     {
       "group": "Spain",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/es.m3u",
-      "sha256": "f14ae5cab2013f32e2c1921dec65ad478a635e61b218e41dc71714c2a21f5b3f",
-      "bytes": 42508,
-      "channels": 283
+      "sha256": "d03baf4fe613a667e26b55f640c66f40cfc98fcf2ff59382dd2648bdc45765bf",
+      "bytes": 42851,
+      "channels": 286
     },
     {
       "group": "Spain (Pluto TV)",
@@ -329,9 +329,9 @@
     {
       "group": "Italy",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/it.m3u",
-      "sha256": "9a782c1095e416815fc10f17a3436285eef746ffb1f9265f9e5314385811de0c",
-      "bytes": 53733,
-      "channels": 368
+      "sha256": "09f75fef4c84eb66b8772c8bb240618c91131a60e44c2351da9cf1271587f8ed",
+      "bytes": 53974,
+      "channels": 370
     },
     {
       "group": "Italy",
