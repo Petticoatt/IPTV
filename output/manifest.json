@@ -3,8 +3,8 @@
   "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
   "group_count": 18,
   "source_count": 45,
-  "channel_count": 6902,
-  "playlist_sha256": "c93dedc6886fbac47bd912463414b20dcbf8acac1c5b2931d0749b18924593fa",
+  "channel_count": 6906,
+  "playlist_sha256": "2c9a528b23362032ff1ffb6b14250ae234841ba31ccfe74ba99f6e0371c617c6",
   "groups": [
     {
       "position": 1,
@@ -76,7 +76,7 @@
       "position": 12,
       "name": "Spain",
       "source_count": 1,
-      "channel_count": 279
+      "channel_count": 283
     },
     {
       "position": 13,
@@ -315,9 +315,9 @@
     {
       "group": "Spain",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/es.m3u",
-      "sha256": "96f27a980a3aeff251616209aa477b72324adcbedc94361f6567905d301f757f",
-      "bytes": 42081,
-      "channels": 279
+      "sha256": "f14ae5cab2013f32e2c1921dec65ad478a635e61b218e41dc71714c2a21f5b3f",
+      "bytes": 42508,
+      "channels": 283
     },
     {
       "group": "Spain (Pluto TV)",
