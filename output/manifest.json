@@ -4,7 +4,7 @@
   "group_count": 18,
   "source_count": 45,
   "channel_count": 6913,
-  "playlist_sha256": "0ba9c526a0ab7751756a4b7301a62ff2e0b71886ab7e7a11caebcdb1bbae3613",
+  "playlist_sha256": "a7a913dc284e2ddf410ed608e4580d55318df29670e368b33e546e2d64ce35ac",
   "groups": [
     {
       "position": 1,
@@ -210,8 +210,8 @@
     {
       "group": "United States",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/us_klowdtv.m3u",
-      "sha256": "f09c9c44b64ae7c66d2d2a3254945341d3ba662e9cc2c63adecf119b7b0ceedd",
-      "bytes": 12536,
+      "sha256": "425122ee66b33bb2b3ce4c198585ec2b14cf95c77dd875ac441b31e1bd0032f0",
+      "bytes": 12593,
       "channels": 98
     },
     {
@@ -280,8 +280,8 @@
     {
       "group": "United Kingdom (Samsung TV)",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/uk_samsung.m3u",
-      "sha256": "52142621900d2b6221af24f172e8beb8de902a61fa62ce06f2f48833fa6fd8aa",
-      "bytes": 26300,
+      "sha256": "50e8238f32ccf3e41eadfc0bac0b3af1ce6fbdf3bcd1dae95a46914948fc9c8f",
+      "bytes": 26320,
       "channels": 176
     },
     {
