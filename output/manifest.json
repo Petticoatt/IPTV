@@ -3,14 +3,14 @@
   "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
   "group_count": 18,
   "source_count": 45,
-  "channel_count": 6909,
-  "playlist_sha256": "37106ede60b50ef83ff5cac3a8308e44d254f592e27eb40f4fa110dc2fc29e38",
+  "channel_count": 6913,
+  "playlist_sha256": "0ba9c526a0ab7751756a4b7301a62ff2e0b71886ab7e7a11caebcdb1bbae3613",
   "groups": [
     {
       "position": 1,
       "name": "United States",
       "source_count": 14,
-      "channel_count": 1800
+      "channel_count": 1805
     },
     {
       "position": 2,
@@ -76,7 +76,7 @@
       "position": 12,
       "name": "Spain",
       "source_count": 1,
-      "channel_count": 286
+      "channel_count": 284
     },
     {
       "position": 13,
@@ -112,16 +112,16 @@
       "position": 18,
       "name": "Russia",
       "source_count": 8,
-      "channel_count": 1047
+      "channel_count": 1048
     }
   ],
   "sources": [
     {
       "group": "United States",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/us.m3u",
-      "sha256": "0fe7d90146976885f7c03d0c0590b74df1a289cd1982ab89f254e3f7175669b0",
-      "bytes": 153815,
-      "channels": 1067
+      "sha256": "0e72825bc38a6ccdbdfa7a6159b4848caf7432e530347236f73bf57d0a7905cc",
+      "bytes": 155254,
+      "channels": 1072
     },
     {
       "group": "United States",
@@ -315,9 +315,9 @@
     {
       "group": "Spain",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/es.m3u",
-      "sha256": "d03baf4fe613a667e26b55f640c66f40cfc98fcf2ff59382dd2648bdc45765bf",
-      "bytes": 42851,
-      "channels": 286
+      "sha256": "e0d9b8381953650660ceed7385579e9345660c5f704cfab3c8468fa06e53bdb2",
+      "bytes": 42601,
+      "channels": 284
     },
     {
       "group": "Spain (Pluto TV)",
@@ -350,8 +350,8 @@
     {
       "group": "France",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/fr.m3u",
-      "sha256": "8037fad94ae1ce7bf43fb51dedd0d9837d5b4a0f50c453a0374cad49e5411a8e",
-      "bytes": 41051,
+      "sha256": "69b6524568d02dfa6258ff007161857b9c7ce4e93e29a9e28b70cf2c7a3da58a",
+      "bytes": 41052,
       "channels": 277
     },
     {
@@ -378,9 +378,9 @@
     {
       "group": "Russia",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/ru.m3u",
-      "sha256": "2c1242f47bc732865120680542e11fa24f9e6a8c4c022b9847d97fa08dd61ea6",
-      "bytes": 88650,
-      "channels": 801
+      "sha256": "858b3946bea3df6c81be110672b56dbf4af6b44710688d95467162aef510f0f0",
+      "bytes": 88757,
+      "channels": 802
     },
     {
       "group": "Russia",
