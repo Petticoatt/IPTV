@@ -3,14 +3,14 @@
   "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
   "group_count": 18,
   "source_count": 45,
-  "channel_count": 6913,
-  "playlist_sha256": "a7a913dc284e2ddf410ed608e4580d55318df29670e368b33e546e2d64ce35ac",
+  "channel_count": 6918,
+  "playlist_sha256": "5a14d20f9a7467ac9efad711f9f9daa5d249424e7f740ee83dd742b607327711",
   "groups": [
     {
       "position": 1,
       "name": "United States",
       "source_count": 14,
-      "channel_count": 1805
+      "channel_count": 1810
     },
     {
       "position": 2,
@@ -119,9 +119,9 @@
     {
       "group": "United States",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/us.m3u",
-      "sha256": "0e72825bc38a6ccdbdfa7a6159b4848caf7432e530347236f73bf57d0a7905cc",
-      "bytes": 155254,
-      "channels": 1072
+      "sha256": "de1bf52ea1e2ac50058d314b6333a62ba1e5335105bf997aabd2068dbdcb4cf1",
+      "bytes": 156202,
+      "channels": 1077
     },
     {
       "group": "United States",
@@ -252,8 +252,8 @@
     {
       "group": "United Kingdom",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/uk.m3u",
-      "sha256": "2633958380c2ed634310dcd7e7ecf67f60918804c61d9b0015ea5fb9f41fac81",
-      "bytes": 42073,
+      "sha256": "d76c7f7d300bb879d15a5edbae81c8191596320b90290d72a2600eb14c5928c3",
+      "bytes": 42071,
       "channels": 237
     },
     {
@@ -280,8 +280,8 @@
     {
       "group": "United Kingdom (Samsung TV)",
       "url": "https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/uk_samsung.m3u",
-      "sha256": "50e8238f32ccf3e41eadfc0bac0b3af1ce6fbdf3bcd1dae95a46914948fc9c8f",
-      "bytes": 26320,
+      "sha256": "ca5b22d4f3b17bae206d4df0429bd0b0010d2577ea6549b6c84973b4db549574",
+      "bytes": 26274,
       "channels": 176
     },
     {
