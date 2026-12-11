@@ -223,9 +223,19 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 http://45.162.64.114/TV_CULTURA/index.m3u8
 #EXTINF:-1 tvg-id="SBTBrasil.br" tvg-logo="https://images.open-epg.com/14237.png" group-title="BR| TV Aberta",BR| SBT
 https://aovivo.maissbt.com/channel_1080.m3u8
+#EXTINF:-1 tvg-id="SBTSP.br" tvg-logo="https://images.open-epg.com/14237.png" group-title="BR| TV Aberta",BR| SBT (SP)
+https://net11.sattvgo.com.br/SBT_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="SBTRJ.br" tvg-logo="https://images.open-epg.com/14237.png" group-title="BR| TV Aberta",BR| SBT (RJ)
+https://net11.sattvgo.com.br/SBT_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-id="SBTBrasil.br" tvg-logo="https://images.open-epg.com/14237.png" group-title="BR| TV Aberta",BR| SBT
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
-#EXTINF:-1 tvg-id="GloboAnhanguera.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="BR| TV Aberta",BR| Globo
+#EXTINF:-1 tvg-id="GloboSP.br" tvg-logo="https://images.seeklogo.com/logo-png/61/1/tv-globo-rio-de-janeiro-logo-png_seeklogo-617512.png" group-title="BR| TV Aberta",BR| Globo (SP)
+https://net11.sattvgo.com.br/GLOBO_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="GloboRJ.br" tvg-logo="https://images.seeklogo.com/logo-png/61/1/tv-globo-rio-de-janeiro-logo-png_seeklogo-617512.png" group-title="BR| TV Aberta",BR| Globo (RJ)
+https://net11.sattvgo.com.br/GLOBO_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-logo="https://images.open-epg.com/14009.png" group-title="BR| TV Aberta",BR| Globo (RS)
+https://gvtelecom.satlabscloud.com.br/RBS_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="GloboAnhanguera.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="BR| TV Aberta",BR| Globo (GO)
 http://79.127.238.228:14173/
 #EXTINF:-1 tvg-id="GloboRJ.br" tvg-logo="https://images.seeklogo.com/logo-png/61/1/tv-globo-rio-de-janeiro-logo-png_seeklogo-617512.png" group-title="BR| TV Aberta",BR| Globo (RJ)
 https://iptv.vivatele.com:443/live/viva_padrao/viva2384/1.m3u8
@@ -234,7 +244,11 @@ http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-logo="https://images.open-epg.com/14154.png" group-title="BR| TV Aberta",BR| Record (Satellite)
 https://media.cdntvms.com.br/record_nacional_sat/index.m3u8
 #EXTINF:-1 tvg-id="RecordTVSP.br" tvg-logo="https://images.open-epg.com/14154.png" group-title="BR| TV Aberta",BR| Record (SP)
+https://net11.sattvgo.com.br/RECORD_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="RecordTVSP.br" tvg-logo="https://images.open-epg.com/14154.png" group-title="BR| TV Aberta",BR| Record (SP)
 http://170.84.165.204:80/Record_HD/index.m3u8
+#EXTINF:-1 tvg-id="RecordTVRJ.br" tvg-logo="https://images.open-epg.com/14154.png" group-title="BR| TV Aberta",BR| Record (RJ)
+https://gvtelecom.satlabscloud.com.br/RECORD_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-id="RecordTVRJ.br" tvg-logo="https://images.open-epg.com/14154.png" group-title="BR| TV Aberta",BR| Record (RJ)
 http://138.255.2.6:8084/RECORD/index.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-logo="https://images.open-epg.com/14154.png" group-title="BR| TV Aberta",BR| Record (MT)
@@ -250,7 +264,11 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-logo="https://images.open-epg.com/21224.png" group-title="BR| TV Aberta",BR| Gazeta
 http://45.162.64.114/TV_GAZETA/index.m3u8
 #EXTINF:-1 tvg-id="BandSP.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png" group-title="BR| TV Aberta",BR| Band (SP)
+https://net11.sattvgo.com.br/BAND_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="BandSP.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png" group-title="BR| TV Aberta",BR| Band (SP)
 https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist-720p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRhYzJhNmU3LWNlZWMtNDhiMS1iYWFlLWMzNmZhYzc0MDAyOSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc4OTY4NjA3NiwibmJmIjoxNzg5Njg2MDc2LCJleHAiOjE3OTIyNzgwNzYsInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6IjRhYzJhNmU3LWNlZWMtNDhiMS1iYWFlLWMzNmZhYzc0MDAyOSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3Rb9TFg5rmkOok4e3S6goHEUOTr5Tg5_SpfXxaxef3A&uid=4ac2a6e7-ceec-48b1-baae-c36fac740029
+#EXTINF:-1 tvg-id="BandRJ.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png" group-title="BR| TV Aberta",BR| Band (RJ)
+https://net11.sattvgo.com.br/BAND_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-id="BandRJ.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png" group-title="BR| TV Aberta",BR| Band (RJ)
 https://hqf6tcxuhk.singularcdn.net.br/live/0194f211-4229-749f-a47e-58f819471024/s1/playlist-720p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRhYzJhNmU3LWNlZWMtNDhiMS1iYWFlLWMzNmZhYzc0MDAyOSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc4OTY4NTg2NywibmJmIjoxNzg5Njg1ODY3LCJleHAiOjE3OTIyNzc4NjcsInVyaV9zdWIiOiIvMDE5NGYyMTEtNDIyOS03NDlmLWE0N2UtNThmODE5NDcxMDI0LyIsInVpZCI6IjRhYzJhNmU3LWNlZWMtNDhiMS1iYWFlLWMzNmZhYzc0MDAyOSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ktyzINe8yvHRa9m-XIrA67K-akc3EsCOYrKS1H5fTC8&uid=4ac2a6e7-ceec-48b1-baae-c36fac740029
 #EXTINF:-1 tvg-id="BandBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/Band_2026_logo.png" group-title="BR| TV Aberta",BR| Band (Satellite)
