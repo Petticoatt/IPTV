@@ -229,15 +229,15 @@ https://net11.sattvgo.com.br/SBT_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01
 https://net11.sattvgo.com.br/SBT_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-id="SBTBrasil.br" tvg-logo="https://images.open-epg.com/14237.png" group-title="BR| TV Aberta",BR| SBT
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
-#EXTINF:-1 tvg-id="GloboSP.br" tvg-logo="https://images.seeklogo.com/logo-png/61/1/tv-globo-rio-de-janeiro-logo-png_seeklogo-617512.png" group-title="BR| TV Aberta",BR| Globo (SP)
+#EXTINF:-1 tvg-id="GloboSP.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="BR| TV Aberta",BR| Globo (SP)
 https://net11.sattvgo.com.br/GLOBO_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-id="GloboRJ.br" tvg-logo="https://images.seeklogo.com/logo-png/61/1/tv-globo-rio-de-janeiro-logo-png_seeklogo-617512.png" group-title="BR| TV Aberta",BR| Globo (RJ)
+#EXTINF:-1 tvg-id="GloboRJ.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="BR| TV Aberta",BR| Globo (RJ)
 https://net11.sattvgo.com.br/GLOBO_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-logo="https://images.open-epg.com/14009.png" group-title="BR| TV Aberta",BR| Globo (RS)
+#EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="BR| TV Aberta",BR| Globo (RS)
 https://gvtelecom.satlabscloud.com.br/RBS_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-id="GloboAnhanguera.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="BR| TV Aberta",BR| Globo (GO)
 http://79.127.238.228:14173/
-#EXTINF:-1 tvg-id="GloboRJ.br" tvg-logo="https://images.seeklogo.com/logo-png/61/1/tv-globo-rio-de-janeiro-logo-png_seeklogo-617512.png" group-title="BR| TV Aberta",BR| Globo (RJ)
+#EXTINF:-1 tvg-id="GloboRJ.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="BR| TV Aberta",BR| Globo (RJ)
 https://iptv.vivatele.com:443/live/viva_padrao/viva2384/1.m3u8
 #EXTINF:-1 tvg-id="GloboBA.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="BR| TV Aberta",BR| Globo (BA)
 http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
